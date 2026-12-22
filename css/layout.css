@@ -1,0 +1,288 @@
+/* Struttura e stile delle pagine.
+   Parto dal telefono (mobile first) e allargo con le @media in fondo. */
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--sfondo);
+  color: var(--testo);
+  font-family: var(--font-testo);
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+h1, h2, h3 { margin: 0 0 .6rem; line-height: 1.1; text-wrap: balance; }
+h1, h2 { font-family: var(--font-titoli); font-weight: 700; }
+h1 { font-size: 3rem; }
+h2 { font-size: 2.2rem; }
+h3 { font-size: 1.2rem; font-weight: 600; line-height: 1.3; }
+
+p { margin: 0 0 1rem; max-width: 68ch; }
+a { color: var(--link); text-underline-offset: 3px; }
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--filo);
+  outline-offset: 3px;
+}
+
+/* classe centrale: tiene il contenuto alla stessa larghezza ovunque */
+.contenitore {
+  width: 100%;
+  max-width: var(--larghezza);
+  margin: 0 auto;
+  padding: 0 var(--spazio);
+}
+
+.salta { position: absolute; left: -999px; }
+.salta:focus { left: 1rem; top: 1rem; z-index: 10; background: #fff; color: #000; padding: .5rem 1rem; }
+
+/* ---------- Intestazione e menu ---------- */
+.testata { background: var(--denim-scuro); border-bottom: 2px dashed var(--filo); }
+
+.testata .contenitore {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  padding-top: .7rem;
+  padding-bottom: .7rem;
+}
+
+.nome {
+  flex: 1 1 0;
+  color: #fff;
+  white-space: nowrap;
+  font-family: var(--font-titoli);
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menu { display: none; order: 3; width: 100%; flex-direction: column; }
+.menu.aperto { display: flex; }
+
+.menu a {
+  padding: .55rem 0;
+  border-bottom: 2px solid transparent;
+  color: var(--su-denim);
+  text-decoration: none;
+}
+
+.menu a:hover { color: #fff; }
+.menu a[aria-current="page"] { color: var(--filo); font-weight: 600; }
+
+.comando {
+  padding: .4rem .6rem;
+  border: 1px solid #7f97bd;
+  border-radius: var(--raggio);
+  background: none;
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.comando:hover { background: var(--denim); }
+
+/* ---------- Tessuto denim (home e titoli delle pagine) ---------- */
+.denim {
+  background-color: var(--denim);
+  background-image: repeating-linear-gradient(115deg, rgba(255,255,255,.05) 0 1px, transparent 1px 4px);
+  color: #fff;
+}
+
+.denim a:not(.bottone) { color: #fff; }
+
+.titolo-pagina { padding: 2.5rem 0 2rem; }
+.titolo-pagina h1 { margin: 0 0 .5rem; }
+.titolo-pagina p { margin: 0; color: var(--su-denim); font-size: 1.25rem; }
+.titolo-pagina .indietro { margin-bottom: 1rem; font-size: 1.05rem; }
+
+/* ---------- Home ---------- */
+.apertura { padding: 3rem 0; }
+.apertura .contenitore { display: grid; gap: 2.5rem; align-items: center; }
+.apertura h1 { font-size: 3.8rem; line-height: .92; margin-bottom: 1.2rem; }
+.apertura p { color: var(--su-denim); font-size: 1.3rem; max-width: 34ch; }
+
+.tasca { width: 100%; max-width: 330px; margin: 0 auto; }
+
+.bottoni { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+
+.bottone {
+  display: inline-block;
+  padding: .65rem 1.3rem;
+  border: 2px solid var(--filo);
+  border-radius: var(--raggio);
+  background: var(--filo);
+  color: #16233f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.bottone:hover { background: #ffc15c; border-color: #ffc15c; }
+.bottone-vuoto { background: transparent; color: #fff; }
+.bottone-vuoto:hover { color: #16233f; }
+
+.sezione { padding: 3.2rem 0; }
+.sezione + .sezione { padding-top: 0; }
+
+/* tappe unite da un filo cucito */
+.tappe { margin: 1.5rem 0 0; padding: 0 0 0 1.6rem; border-left: 3px dashed var(--filo); list-style: none; }
+.tappe > li { position: relative; padding-bottom: 1.8rem; }
+.tappe > li:last-child { padding-bottom: 0; }
+
+.tappe > li::before {
+  content: "";
+  position: absolute;
+  top: .3rem;
+  left: calc(-1.6rem - 11px);
+  width: 19px;
+  height: 19px;
+  border: 4px solid var(--filo);
+  border-radius: 50%;
+  background: var(--sfondo);
+}
+
+.tappe .adesso::before { background: var(--filo); }
+.tappe p { margin-bottom: .4rem; }
+.periodo { color: var(--testo-tenue); font-weight: 600; }
+
+/* foto e testo affiancati */
+.affianca { display: grid; gap: 1.8rem; align-items: center; }
+.affianca img { width: 100%; border-radius: var(--raggio); }
+
+.cv { padding: 3rem 0; }
+.cv p { color: var(--su-denim); }
+.cv img { width: 100%; max-width: 300px; margin: 0 auto; }
+
+/* ---------- Pagine interne ---------- */
+.pagina { padding-top: 2.5rem; padding-bottom: 4rem; }
+.pagina section { margin-bottom: 3.5rem; scroll-margin-top: 1rem; }
+.pagina section:last-child { margin-bottom: 0; }
+.pagina h3 { margin-top: 2rem; }
+.pagina .tappe h3, .pagina .progetto h3 { margin-top: 0; }
+
+.indice { margin-bottom: 2.5rem; }
+.indice ul { display: flex; flex-wrap: wrap; gap: .3rem 1.3rem; margin: 0; padding: 0; list-style: none; }
+
+.introduzione { color: var(--testo-tenue); font-size: 1.25rem; }
+
+/* coppie nome e descrizione, divise da una riga */
+.tabella + p { margin-top: 1rem; }
+
+.voci { margin: 1rem 0 0; }
+.voci > div { padding: .8rem 0; border-top: 1px solid var(--bordo); }
+.voci > div:last-child { border-bottom: 1px solid var(--bordo); }
+.voci dt { font-weight: 600; }
+.voci dd { margin: 0; max-width: 62ch; color: var(--testo-tenue); }
+
+.elenco { padding-left: 1.3rem; }
+.elenco li { margin-bottom: .5rem; max-width: 66ch; }
+.elenco li::marker { font-weight: 600; }
+
+.logo { padding: .6rem 1rem; border-radius: var(--raggio); background: #fff; }
+
+figure { margin: 1.5rem 0; }
+figure img { border-radius: var(--raggio); }
+figcaption { margin-top: .5rem; color: var(--testo-tenue); font-size: 1rem; }
+
+.riquadro { padding: 1.5rem; border: 2px dashed var(--filo); border-radius: var(--raggio); background: var(--superficie); }
+.riquadro p:last-child { margin-bottom: 0; }
+
+.tabella { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .7rem .8rem .7rem 0; border-bottom: 1px solid var(--bordo); text-align: left; vertical-align: top; }
+
+.foto-panorama { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 60%; }
+
+.voto { display: block; width: 100%; max-width: 260px; height: 12px; margin-top: .3rem; accent-color: var(--denim); }
+
+/* sul telefono il Gantt scorre di lato invece di diventare illeggibile */
+.gantt { width: 100%; min-width: 640px; border-radius: var(--raggio); }
+
+/* ---------- Progetti e fasi di lavoro ---------- */
+.filtri { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.2rem 0; }
+
+.filtro {
+  padding: .35rem .9rem;
+  border: 1px solid var(--link);
+  border-radius: var(--raggio);
+  background: transparent;
+  color: var(--link);
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.filtro[aria-pressed="true"] { background: var(--filo); border-color: var(--filo); color: #16233f; font-weight: 600; }
+
+.progetti { display: grid; gap: 1.8rem; }
+
+/* finché è vuoto tengo lo spazio, così la pagina non salta */
+.progetti:empty { min-height: 90rem; }
+.progetto { overflow: hidden; border: 1px solid var(--bordo); border-radius: var(--raggio); background: var(--superficie); }
+.progetto img { width: 100%; height: 220px; object-fit: cover; object-position: center 65%; }
+.progetto img[src$="sito.jpg"] { object-position: top; }
+.progetto-testo { padding: 1.2rem 1.3rem; }
+.tecnologie { color: var(--testo-tenue); font-size: 1rem; }
+
+.fasi { display: grid; gap: 1.8rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
+.pagina .fasi h3 { margin: .8rem 0 .3rem; }
+.fasi p { margin: 0; color: var(--testo-tenue); }
+.fasi img { width: 100%; height: 240px; border-radius: var(--raggio); object-fit: cover; background: #fff; }
+
+/* il diagramma UML è molto alto: nell'anteprima ne mostro la parte iniziale */
+.anteprima-uml { width: 100%; height: 420px; object-fit: cover; object-position: top; background: #fff; }
+
+/* ---------- Piè di pagina ---------- */
+.piede { padding: 1.8rem 0; border-top: 2px dashed var(--filo); background: var(--denim-scuro); color: var(--su-denim); font-size: 1rem; }
+.piede p { margin: 0 0 .3rem; }
+.piede a { color: #fff; }
+
+/* ---------- Tablet ---------- */
+@media (min-width: 700px) {
+  .apertura .contenitore { grid-template-columns: 1.35fr 1fr; }
+  .affianca { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .affianca.foto-larga { grid-template-columns: 1.3fr 1fr; }
+  .progetti, .fasi { grid-template-columns: 1fr 1fr; }
+  .voci > div { display: grid; grid-template-columns: 13rem 1fr; gap: 1.5rem; }
+  .cv .contenitore { grid-template-columns: 1.4fr 1fr; }
+}
+
+/* ---------- Computer ---------- */
+@media (min-width: 960px) {
+  h1 { font-size: 3.8rem; }
+  h2 { font-size: 2.6rem; }
+  .apertura h1 { font-size: 7rem; }
+  .progetti { grid-template-columns: repeat(3, 1fr); }
+  .progetti:empty { min-height: 29rem; }
+  .testata .contenitore { gap: 1rem; }
+  .nome { font-size: 1.5rem; }
+
+  #apri-menu { display: none; }
+  .menu { display: flex; order: 0; width: auto; flex-direction: row; gap: 1.5rem; }
+  .menu a { padding: .3rem 0; }
+  .menu a[aria-current="page"] { border-bottom: 2px dashed var(--filo); }
+
+  /* le tappe della home si mettono in orizzontale */
+  .tappe-larghe { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 1.8rem 0 0; border-left: 0; border-top: 3px dashed var(--filo); }
+  .tappe-larghe > li { padding-bottom: 0; }
+  .tappe-larghe > li::before { top: calc(-1.8rem - 11px); left: 0; }
+
+  /* indice fisso a sinistra, contenuto a destra */
+  .con-indice { display: grid; grid-template-columns: 190px 1fr; gap: 3.5rem; align-items: start; }
+  .con-indice > * { min-width: 0; }
+  .indice { position: sticky; top: 2rem; margin: 0; }
+  .indice ul { flex-direction: column; gap: .7rem; padding-left: 1rem; border-left: 3px dashed var(--filo); }
+}
+
+/* chi ha tolto le animazioni dal computer non vede lo scorrimento */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

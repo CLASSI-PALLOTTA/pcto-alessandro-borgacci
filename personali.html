@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attività personali, Alessandro Borgacci</title>
+  <meta name="description" content="I progetti di Alessandro Borgacci: il videogioco BallGame, il gestionale della pizzeria e questo sito.">
+  <link rel="icon" href="assets/img/icona.svg">
+  <!-- carico subito i caratteri, così il testo non cambia forma -->
+  <link rel="preload" href="assets/font/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/font/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <div class="contenitore">
+      <a class="nome" href="index.html">Alessandro Borgacci</a>
+      <nav class="menu" id="menu" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="chi-sono.html">Chi sono</a>
+        <a href="fsl.html">Scuola Lavoro</a>
+        <a href="extra.html">Attività extra</a>
+        <a href="personali.html" aria-current="page">Attività personali</a>
+      </nav>
+      <button class="comando" id="cambia-tema" type="button">Tema scuro</button>
+      <button class="comando" id="apri-menu" type="button">Menu</button>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <div class="denim titolo-pagina">
+      <div class="contenitore">
+        <h1>Attività personali</h1>
+        <p>I progetti che ho realizzato a scuola e fuori.</p>
+      </div>
+    </div>
+
+    <div class="contenitore pagina">
+      <section>
+        <h2>I miei progetti</h2>
+        <div class="filtri">
+          <button class="filtro" type="button" aria-pressed="true">Tutti</button>
+          <button class="filtro" type="button" aria-pressed="false">C#</button>
+          <button class="filtro" type="button" aria-pressed="false">UML</button>
+          <button class="filtro" type="button" aria-pressed="false">JavaScript</button>
+        </div>
+        <!-- contenitore vuoto: lo riempie JavaScript con i dati di catalogo.json -->
+        <div class="progetti" id="progetti"></div>
+      </section>
+
+      <section id="sito">
+        <h2>Come è fatto questo sito</h2>
+        <p class="introduzione">HTML5, CSS e JavaScript, senza librerie. Il codice segue il modello MVC, tutto nel browser.</p>
+        <dl class="voci">
+          <div><dt>Model</dt><dd>Legge i dati da <code>catalogo.json</code> e salva il tema nel <code>localStorage</code>. Non tocca mai la pagina.</dd></div>
+          <div><dt>View</dt><dd>Trasforma i dati in HTML e li inserisce nel contenitore vuoto.</dd></div>
+          <div><dt>Controller</dt><dd>Ascolta i click, chiede i dati al Model e dice alla View di aggiornarsi.</dd></div>
+        </dl>
+        <h3>Cosa succede quando si clicca un filtro</h3>
+        <ol class="elenco">
+          <li>Il Controller riceve il click e legge la tecnologia scelta.</li>
+          <li>Il Model restituisce solo i progetti con quella tecnologia.</li>
+          <li>La View ridisegna l'elenco.</li>
+        </ol>
+
+        <h3>Piano di lavoro in tre giorni</h3>
+        <div class="tabella" tabindex="0" role="region" aria-label="Diagramma di Gantt">
+          <img class="gantt" src="docs/piano-di-progetto/gantt.svg" alt="Diagramma di Gantt: giorno 1 analisi e design, giorno 2 HTML e CSS, tra il giorno 2 e il giorno 3 JavaScript, fine giorno 3 prove e pubblicazione" width="1020" height="446">
+        </div>
+        <p>Il primo giorno ho deciso contenuti e grafica, il secondo ho scritto le pagine, il terzo ho finito il JavaScript, fatto le prove e pubblicato il sito.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="piede">
+    <div class="contenitore">
+      <p>Alessandro Borgacci, classe 5AM, ITIS Marconi Pieralisi di Jesi. Esame di Stato 2027.</p>
+      <p><a href="https://github.com/CLASSI-PALLOTTA/pcto-alessandro-borgacci">Codice del sito su GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

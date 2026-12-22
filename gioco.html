@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BallGame, Alessandro Borgacci</title>
+  <meta name="description" content="BallGame, videogioco a piattaforme in C# di Alessandro Borgacci e Daniel Crevatin.">
+  <link rel="icon" href="assets/img/icona.svg">
+  <!-- carico subito i caratteri, così il testo non cambia forma -->
+  <link rel="preload" href="assets/font/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/font/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <div class="contenitore">
+      <a class="nome" href="index.html">Alessandro Borgacci</a>
+      <nav class="menu" id="menu" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="chi-sono.html">Chi sono</a>
+        <a href="fsl.html">Scuola Lavoro</a>
+        <a href="extra.html">Attività extra</a>
+        <a href="personali.html" aria-current="page">Attività personali</a>
+      </nav>
+      <button class="comando" id="cambia-tema" type="button">Tema scuro</button>
+      <button class="comando" id="apri-menu" type="button">Menu</button>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <div class="denim titolo-pagina">
+      <div class="contenitore">
+        <p class="indietro"><a href="personali.html">Torna alle attività personali</a></p>
+        <h1>BallGame</h1>
+        <p>Videogioco a piattaforme in C#, fatto con Daniel Crevatin a giugno 2025.</p>
+      </div>
+    </div>
+
+    <div class="contenitore pagina">
+      <section class="affianca foto-larga">
+        <img src="assets/img/gioco-scena.jpg" alt="La palla rossa, il mostro, gli spuntoni e la bandiera di BallGame" width="900" height="676">
+        <div>
+          <h2>Il gioco</h2>
+          <p>Si guida la palla rossa tra mostri, spuntoni e palle di cannone. Ci sono tre livelli e tre vite, mostrate come cuori.</p>
+          <p>Ci si muove con A e D e si salta con la barra spaziatrice.</p>
+          <p>È scritto in C# con Windows Forms.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Come funziona</h2>
+        <dl class="voci">
+          <div><dt>Ciclo di gioco</dt><dd>Un Timer ogni 20 millisecondi aggiorna posizioni e collisioni.</dd></div>
+          <div><dt>Gravità e salto</dt><dd>A ogni ciclo la velocità di caduta aumenta. Si salta solo da una superficie.</dd></div>
+          <div><dt>Nemici</dt><dd>Mostri, spuntoni e palle di cannone fanno perdere una vita.</dd></div>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Cosa ho imparato</h2>
+        <p>Con Daniel ci siamo divisi grafica, livelli e logica. La parte più difficile è stata far funzionare bene collisioni e gravità.</p>
+        <p>È bello vedere il codice trasformarsi in un gioco.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="piede">
+    <div class="contenitore">
+      <p>Alessandro Borgacci, classe 5AM, ITIS Marconi Pieralisi di Jesi. Esame di Stato 2027.</p>
+      <p><a href="https://github.com/CLASSI-PALLOTTA/pcto-alessandro-borgacci">Codice del sito su GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

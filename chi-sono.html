@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chi sono, Alessandro Borgacci</title>
+  <meta name="description" content="Chi è Alessandro Borgacci: profilo, percorso scolastico, competenze, lingue e interessi.">
+  <link rel="icon" href="assets/img/icona.svg">
+  <!-- carico subito i caratteri, così il testo non cambia forma -->
+  <link rel="preload" href="assets/font/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/font/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <div class="contenitore">
+      <a class="nome" href="index.html">Alessandro Borgacci</a>
+      <nav class="menu" id="menu" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="chi-sono.html" aria-current="page">Chi sono</a>
+        <a href="fsl.html">Scuola Lavoro</a>
+        <a href="extra.html">Attività extra</a>
+        <a href="personali.html">Attività personali</a>
+      </nav>
+      <button class="comando" id="cambia-tema" type="button">Tema scuro</button>
+      <button class="comando" id="apri-menu" type="button">Menu</button>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <div class="denim titolo-pagina">
+      <div class="contenitore">
+        <h1>Chi sono</h1>
+        <p>Da dove vengo, cosa studio e cosa mi piace.</p>
+      </div>
+    </div>
+
+    <div class="contenitore pagina con-indice">
+      <nav class="indice" aria-label="Indice della pagina">
+        <ul>
+          <li><a href="#profilo">Profilo</a></li>
+          <li><a href="#percorso">Percorso</a></li>
+          <li><a href="#competenze-lista">Competenze</a></li>
+          <li><a href="#lingue">Lingue</a></li>
+          <li><a href="#interessi">Interessi</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <section id="profilo">
+          <h2>Profilo</h2>
+          <p class="introduzione">Mi chiamo Alessandro Borgacci e frequento l'ultimo anno di Informatica all'ITIS Marconi Pieralisi di Jesi.</p>
+          <p>Vengo da Ostra Vetere. Ho scelto l'ITIS perché volevo capire come funzionano i computer da dentro. Mi piacciono anche l'elettronica e risolvere problemi.</p>
+          <p>Ho lavorato in squadra in un'azienda vera, imparo in fretta e sono una persona responsabile e puntuale. Dopo l'Esame di Stato vorrei iniziare a lavorare nel supporto informatico (IT support).</p>
+        </section>
+
+        <section id="percorso">
+          <h2>Percorso</h2>
+          <ol class="tappe">
+            <li>
+              <p class="periodo">2019 – 2022</p>
+              <h3>Licenza media</h3>
+              <p>Scuola «Ugo Foscolo», Ostra Vetere.</p>
+            </li>
+            <li class="adesso">
+              <p class="periodo">2022 – oggi</p>
+              <h3>Quinto anno, indirizzo Informatica</h3>
+              <p>ITIS Marconi Pieralisi, Jesi. Studio programmazione, database, reti e sistemi. L'Esame di Stato è a giugno 2027.</p>
+            </li>
+            <li>
+              <p class="periodo">Fine maggio – giugno 2026 e settembre 2026</p>
+              <h3>Formazione Scuola Lavoro in JAM International</h3>
+              <p>Pongelli. Ho assemblato cavi e connettori e li ho montati nei quadri elettrici e nelle macchine.</p>
+              <p><a href="fsl.html">Leggi l'esperienza completa</a></p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="competenze-lista">
+          <h2>Competenze</h2>
+          <p>Per ognuna ho scritto dove l'ho usata.</p>
+          <dl class="voci">
+            <div><dt>C# e Windows Forms</dt><dd>Il videogioco BallGame e il gestionale della pizzeria.</dd></div>
+            <div><dt>HTML, CSS e JavaScript</dt><dd>Questo sito, senza librerie.</dd></div>
+            <div><dt>Progettazione ER e UML</dt><dd>Gli schemi del gestionale della pizzeria.</dd></div>
+            <div><dt>Database SQL, reti, Windows e Linux</dt><dd>Le materie di indirizzo studiate all'ITIS.</dd></div>
+            <div><dt>Cablaggio e quadri elettrici</dt><dd>Cavi, connettori e scatole montati in JAM International.</dd></div>
+            <div><dt>Basi di elettronica</dt><dd>Breadboard e circuiti a scuola, schede e alimentatori in azienda.</dd></div>
+            <div><dt>Lavoro di squadra</dt><dd>Ho lavorato con i colleghi e con il mio compagno Daniel.</dd></div>
+            <div><dt>Problem solving</dt><dd>All'inizio saldavo male: mi sono esercitato fino a migliorare.</dd></div>
+            <div><dt>Puntualità e responsabilità</dt><dd>Orario di lavoro rispettato ogni giorno in azienda.</dd></div>
+          </dl>
+        </section>
+
+        <section id="lingue">
+          <h2>Lingue</h2>
+          <dl class="voci">
+            <div><dt>Italiano</dt><dd>Madrelingua</dd></div>
+            <div><dt>Inglese</dt><dd>B1 in ascolto, lettura, parlato e scrittura</dd></div>
+            <div><dt>Spagnolo</dt><dd>A2</dd></div>
+          </dl>
+        </section>
+
+        <section id="interessi">
+          <h2>Interessi</h2>
+          <dl class="voci">
+            <div><dt>Computer</dt><dd>Sono la mia passione e il motivo per cui ho scelto l'indirizzo Informatica.</dd></div>
+            <div><dt>Elettronica</dt><dd>Mi piace capire come sono fatte le cose. In azienda l'ho vista applicata a macchine vere.</dd></div>
+            <div><dt>Sport</dt><dd>Palestra, tennis e calcio. Lo sport di squadra mi aiuta a collaborare con gli altri.</dd></div>
+          </dl>
+        </section>
+
+        <section id="contatti">
+          <h2>Contatti</h2>
+          <p>Email: <a href="mailto:borgaccialessandro@gmail.com">borgaccialessandro@gmail.com</a></p>
+          <p><a href="assets/docs/Alessandro_Borgacci_CV.pdf" download>Scarica il CV in PDF</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="piede">
+    <div class="contenitore">
+      <p>Alessandro Borgacci, classe 5AM, ITIS Marconi Pieralisi di Jesi. Esame di Stato 2027.</p>
+      <p><a href="https://github.com/CLASSI-PALLOTTA/pcto-alessandro-borgacci">Codice del sito su GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

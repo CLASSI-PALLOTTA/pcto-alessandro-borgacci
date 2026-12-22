@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formazione Scuola Lavoro, Alessandro Borgacci</title>
+  <meta name="description" content="La Formazione Scuola Lavoro di Alessandro Borgacci in JAM International: azienda, mansioni, collegamenti con la scuola, tutor e impressioni.">
+  <link rel="icon" href="assets/img/icona.svg">
+  <!-- carico subito i caratteri, così il testo non cambia forma -->
+  <link rel="preload" href="assets/font/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/font/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <div class="contenitore">
+      <a class="nome" href="index.html">Alessandro Borgacci</a>
+      <nav class="menu" id="menu" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="chi-sono.html">Chi sono</a>
+        <a href="fsl.html" aria-current="page">Scuola Lavoro</a>
+        <a href="extra.html">Attività extra</a>
+        <a href="personali.html">Attività personali</a>
+      </nav>
+      <button class="comando" id="cambia-tema" type="button">Tema scuro</button>
+      <button class="comando" id="apri-menu" type="button">Menu</button>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <div class="denim titolo-pagina">
+      <div class="contenitore">
+        <h1>Formazione Scuola Lavoro</h1>
+        <p>JAM International, Pongelli. Fine maggio – giugno 2026 e settembre 2026.</p>
+      </div>
+    </div>
+
+    <div class="contenitore pagina con-indice">
+      <nav class="indice" aria-label="Indice della pagina">
+        <ul>
+          <li><a href="#azienda">Azienda</a></li>
+          <li><a href="#fasi-lavoro">Dal cavo alla macchina</a></li>
+          <li><a href="#mansioni">Mansioni</a></li>
+          <li><a href="#scuola">Scuola e lavoro</a></li>
+          <li><a href="#tutor">Tutor e squadra</a></li>
+          <li><a href="#impressioni">Impressioni</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <section id="azienda">
+          <h2>L'azienda</h2>
+          <img class="logo" src="assets/img/logo.png" alt="Logo di JAM International" width="227" height="72">
+          <h3>Il core business</h3>
+          <p class="introduzione">JAM International costruisce e vende macchine che cuciono le tasche dei jeans.</p>
+          <p>È una piccola azienda, circa quaranta persone, divisa in tre reparti che lavorano sulla stessa macchina.</p>
+          <dl class="voci">
+            <div><dt>Meccanica</dt><dd>Costruisce la macchina.</dd></div>
+            <div><dt>Elettronica</dt><dd>Realizza i quadri elettrici che la alimentano e la controllano. È il reparto dove ho passato più tempo.</dd></div>
+            <div><dt>Informatica</dt><dd>Crea l'interfaccia grafica con cui l'operatore la comanda.</dd></div>
+          </dl>
+          <figure>
+            <img class="foto-panorama" src="assets/img/reparto.jpg" alt="Il reparto produzione con le macchine in fila" width="756" height="723">
+            <figcaption>Il reparto produzione. La sede è in Via G. Perini 2, a Pongelli.</figcaption>
+          </figure>
+        </section>
+
+        <section id="fasi-lavoro">
+          <h2>Dal cavo alla macchina</h2>
+          <p>Le quattro fasi del reparto elettronico. Clicca su una foto per ingrandirla.</p>
+          <ol class="fasi">
+            <li>
+              <a href="assets/img/banco.jpg"><img src="assets/img/banco.jpg" alt="Il banco di lavoro con cavi, connettori e pinze"></a>
+              <h3>1. Si preparano i cavi</h3>
+              <p>Sul banco si preparano cavi e connettori.</p>
+            </li>
+            <li>
+              <a href="assets/img/cablaggio.jpg"><img src="assets/img/cablaggio.jpg" alt="Il cablaggio dentro un quadro elettrico"></a>
+              <h3>2. Si collegano e si saldano i fili</h3>
+              <p>Ogni filo va al suo posto, nelle morsettiere o saldato.</p>
+            </li>
+            <li>
+              <a href="assets/img/scatola.jpg"><img src="assets/img/scatola.jpg" alt="Scatola elettrica con scheda e alimentatore"></a>
+              <h3>3. Si monta la scatola</h3>
+              <p>Schede e alimentatore vengono assemblati nella scatola elettrica.</p>
+            </li>
+            <li>
+              <a href="assets/img/macchina.jpg"><img src="assets/img/macchina.jpg" alt="Una macchina costruita da JAM International"></a>
+              <h3>4. Si installa e si collauda</h3>
+              <p>La scatola entra nella macchina e si controlla che tutto funzioni.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="mansioni">
+          <h2>Le mie mansioni</h2>
+          <p class="introduzione">Non ho solo osservato: ho fatto lavoro vero, e la precisione era la cosa più importante.</p>
+          <dl class="voci">
+            <div><dt>Cablaggio e saldatura</dt><dd>Ho preparato, collegato e saldato i fili, assemblando cavi e connettori.</dd></div>
+            <div><dt>Montaggio del quadro</dt><dd>Ho montato la scatola con le schede e l'alimentatore.</dd></div>
+            <div><dt>Collaudo</dt><dd>Ho installato la scatola nella macchina e controllato che funzionasse.</dd></div>
+            <div><dt>Interfaccia grafica</dt><dd>Per un breve periodo, nel reparto informatico, ho lavorato sull'interfaccia della macchina.</dd></div>
+          </dl>
+
+          <h3>Una giornata tipo</h3>
+          <ol class="elenco">
+            <li>Alle 8:00 arrivo in reparto e il tutor mi indica i lavori della giornata.</li>
+            <li>In mattinata preparo cavi e connettori e saldo i fili al banco.</li>
+            <li>Dopo la pausa pranzo monto schede e alimentatore nelle scatole, o le installo nelle macchine.</li>
+            <li>Prima di uscire, alle 18:00, riordino il banco e controllo il lavoro con il tutor.</li>
+          </ol>
+
+          <h3>Strumenti e materiali</h3>
+          <p>Usavo saldatore, cacciaviti e altri utensili manuali, e un computer per l'interfaccia. I materiali erano cavi, schede elettroniche, alimentatori, morsettiere e connettori. Molti li conoscevo già da scuola; nuovo era il modo di lavorare di un'azienda.</p>
+
+          <h3>Sicurezza</h3>
+          <p>Prima di iniziare ho seguito il corso sulla sicurezza della scuola, poi il tutor mi ha spiegato le regole del reparto. Si lavora con occhiali protettivi e scarpe adatte, e prima di toccare un quadro elettrico si controlla che sia scollegato dalla corrente.</p>
+        </section>
+
+        <section id="scuola">
+          <h2>Quello che ho studiato e ho ritrovato</h2>
+          <dl class="voci">
+            <div><dt>Informatica</dt><dd>L'interfaccia di una macchina segue la stessa idea di un sito: dare all'utente comandi chiari e semplici.</dd></div>
+            <div><dt>Elettronica e sistemi</dt><dd>Schede, alimentatori, morsettiere e connettori: ho visto nella pratica quello che a scuola provo su breadboard.</dd></div>
+            <div><dt>Gestione progetto (GPOI)</dt><dd>Preparare, collegare, assemblare e collaudare sono fasi in sequenza, come quelle di un progetto.</dd></div>
+          </dl>
+        </section>
+
+        <section id="tutor">
+          <h2>Tutor e squadra</h2>
+          <p>Il mio tutor aziendale era <strong>Francesco</strong>. Nei primi giorni mi ha mostrato cosa fare, mi spiegava ogni compito e rispondeva a tutti i miei dubbi. Con il tempo ho lavorato in modo sempre più autonomo.</p>
+          <p>Ero accanto ai colleghi e al mio compagno Daniel. Si scherzava, ma quando era il momento di lavorare eravamo seri.</p>
+          <p>Il tutor scolastico ci ha spiegato il progetto prima di iniziare ed è stato disponibile per ogni domanda.</p>
+        </section>
+
+        <section id="impressioni">
+          <h2>Le mie impressioni</h2>
+          <p class="introduzione">Volevo vedere un lavoro vero e un'azienda vera, e l'ho fatto.</p>
+
+          <h3>Le difficoltà e come le ho superate</h3>
+          <div class="tabella">
+            <table>
+              <thead><tr><th scope="col">Difficoltà</th><th scope="col">Cosa ho fatto</th></tr></thead>
+              <tbody>
+                <tr><td>Era tutto nuovo: l'azienda e le persone.</td><td>Ho osservato i colleghi e ho fatto domande.</td></tr>
+                <tr><td>All'inizio saldavo male i fili.</td><td>Mi sono esercitato e sono migliorato molto.</td></tr>
+                <tr><td>Alcuni lavori erano ripetitivi.</td><td>Sono rimasto concentrato su quello che stavo imparando.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Cosa ho capito di me</h3>
+          <p>Imparo dai miei errori, lavoro bene con gli altri e prendo sul serio quello che faccio. Ho anche scoperto che la routine non fa per me: cercherò un lavoro con sfide nuove, partendo dal supporto informatico.</p>
+
+          <h3>Il mio giudizio, da 1 a 5</h3>
+          <p><label>Utilità per il mio futuro: 4 <progress class="voto" max="5" value="4"></progress></label></p>
+          <p><label>Difficoltà del lavoro: 3 <progress class="voto" max="5" value="3"></progress></label></p>
+          <p><label>Quanto la consiglio ai compagni: 4 <progress class="voto" max="5" value="4"></progress></label></p>
+
+          <h3>Cosa cambierei</h3>
+          <div class="riquadro">
+            <p>Secondo me la Formazione Scuola Lavoro va riproposta, perché aiuta a capire cosa fare dopo. Farei tre modifiche:</p>
+            <ul class="elenco">
+              <li>far ruotare gli studenti tra compiti diversi;</li>
+              <li>presentare tutti i reparti il primo giorno;</li>
+              <li>dedicare un momento al feedback alla fine.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="piede">
+    <div class="contenitore">
+      <p>Alessandro Borgacci, classe 5AM, ITIS Marconi Pieralisi di Jesi. Esame di Stato 2027.</p>
+      <p><a href="https://github.com/CLASSI-PALLOTTA/pcto-alessandro-borgacci">Codice del sito su GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

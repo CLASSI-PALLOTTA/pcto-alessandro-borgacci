@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alessandro Borgacci, Esame di Stato 2027</title>
+  <meta name="description" content="Il percorso di Alessandro Borgacci per l'Esame di Stato 2027: ITIS Informatica, Formazione Scuola Lavoro in JAM International e progetti personali.">
+  <link rel="icon" href="assets/img/icona.svg">
+  <!-- carico subito i caratteri, così il testo non cambia forma -->
+  <link rel="preload" href="assets/font/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/font/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <div class="contenitore">
+      <a class="nome" href="index.html">Alessandro Borgacci</a>
+      <nav class="menu" id="menu" aria-label="Menu principale">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="chi-sono.html">Chi sono</a>
+        <a href="fsl.html">Scuola Lavoro</a>
+        <a href="extra.html">Attività extra</a>
+        <a href="personali.html">Attività personali</a>
+      </nav>
+      <button class="comando" id="cambia-tema" type="button">Tema scuro</button>
+      <button class="comando" id="apri-menu" type="button">Menu</button>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <div class="denim apertura">
+      <div class="contenitore">
+        <div>
+          <h1>Alessandro Borgacci</h1>
+          <p>Frequento la quinta Informatica all'ITIS Marconi Pieralisi di Jesi. Ho fatto la Formazione Scuola Lavoro in un'azienda che costruisce macchine per cucire le tasche dei jeans.</p>
+          <div class="bottoni">
+            <a class="bottone" href="fsl.html">La mia esperienza in azienda</a>
+            <a class="bottone bottone-vuoto" href="chi-sono.html">Chi sono</a>
+          </div>
+        </div>
+
+        <img class="tasca" src="assets/img/tasca.svg" alt="Alessandro Borgacci, foto dentro una tasca di jeans" width="400" height="500">
+      </div>
+    </div>
+
+    <section class="sezione">
+      <div class="contenitore">
+        <h2>Il mio percorso</h2>
+        <ol class="tappe tappe-larghe">
+          <li>
+            <p class="periodo">2019 – 2022</p>
+            <h3>Scuola media «Ugo Foscolo»</h3>
+            <p>Le medie a Ostra Vetere, il mio paese. Da qui ho scelto l'indirizzo Informatica.</p>
+          </li>
+          <li class="adesso">
+            <p class="periodo">2022 – oggi</p>
+            <h3>ITIS Marconi Pieralisi, Jesi</h3>
+            <p>Sono al quinto e ultimo anno. A giugno 2027 farò l'Esame di Stato.</p>
+          </li>
+          <li>
+            <p class="periodo">Maggio – giugno e settembre 2026</p>
+            <h3>JAM International, Pongelli</h3>
+            <p>Due periodi di Formazione Scuola Lavoro tra cavi, quadri elettrici e interfacce.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <div class="contenitore affianca foto-larga">
+        <img src="assets/img/reparto.jpg" alt="Il reparto produzione di JAM International" width="756" height="723">
+        <div>
+          <h2>Tre reparti, una macchina</h2>
+          <p>In azienda ho visto che meccanica, elettronica e informatica funzionano solo insieme. Io ho lavorato soprattutto nel reparto elettronico, e per un breve periodo sull'interfaccia della macchina.</p>
+          <p><a href="fsl.html#mansioni">Le mansioni che ho svolto</a></p>
+          <p><a href="fsl.html#impressioni">Le mie impressioni</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <div class="contenitore affianca">
+        <div>
+          <h2>Progetti e corsi</h2>
+          <p>Con Daniel Crevatin ho fatto un videogioco a piattaforme e il gestionale di una pizzeria, tutti e due in C#.</p>
+          <p>Fuori dall'orario di lezione ho seguito un corso su Intelligenza Artificiale e Big Data.</p>
+          <p><a href="personali.html">I miei progetti</a></p>
+          <p><a href="extra.html">Il corso su IA e Big Data</a></p>
+        </div>
+        <img src="assets/img/gioco-scena.jpg" alt="Una scena del videogioco BallGame" width="900" height="676">
+      </div>
+    </section>
+
+    <section class="denim cv">
+      <div class="contenitore affianca">
+        <div>
+          <h2>Il mio curriculum</h2>
+          <p>Studi, esperienza, competenze e lingue in una pagina, in inglese. Dopo l'esame vorrei iniziare a lavorare nel supporto informatico.</p>
+          <a class="bottone" href="assets/docs/Alessandro_Borgacci_CV.pdf" download>Scarica il CV in PDF</a>
+        </div>
+        <img src="assets/img/cv.png" alt="Anteprima del curriculum di Alessandro Borgacci" width="794" height="1123">
+      </div>
+    </section>
+  </main>
+
+  <footer class="piede">
+    <div class="contenitore">
+      <p>Alessandro Borgacci, classe 5AM, ITIS Marconi Pieralisi di Jesi. Esame di Stato 2027.</p>
+      <p><a href="https://github.com/CLASSI-PALLOTTA/pcto-alessandro-borgacci">Codice del sito su GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

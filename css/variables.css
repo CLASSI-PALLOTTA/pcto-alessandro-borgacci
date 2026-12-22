@@ -1,0 +1,59 @@
+/* Colori, caratteri e misure del sito.
+   L'idea viene dai jeans: blu denim e filo arancione delle cuciture,
+   perché JAM International costruisce macchine che cuciono le tasche. */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("../assets/font/barlow-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("../assets/font/barlow-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("../assets/font/barlow-condensed-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* tema chiaro */
+  --sfondo: #f2f5f9;
+  --superficie: #ffffff;
+  --testo: #16233f;
+  --testo-tenue: #4a5872;
+  --link: #24477d;
+  --bordo: #cbd6e4;
+
+  /* colori che non cambiano con il tema */
+  --denim: #24477d;
+  --denim-scuro: #172e57;
+  --filo: #f0a832;
+  --su-denim: #dbe6f5;
+
+  /* caratteri */
+  --font-testo: "Barlow", Arial, sans-serif;
+  --font-titoli: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+
+  /* misure */
+  --larghezza: 1120px;
+  --spazio: 1.5rem;
+  --raggio: 6px;
+}
+
+/* tema scuro: cambio solo le variabili, il resto del CSS non si tocca */
+body.scuro {
+  --sfondo: #0f1a30;
+  --superficie: #182747;
+  --testo: #e9eff9;
+  --testo-tenue: #b3c1d9;
+  --link: #a5c5f7;
+  --bordo: #35496f;
+}

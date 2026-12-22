@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestionale della pizzeria, Alessandro Borgacci</title>
+  <meta name="description" content="Il gestionale di una pizzeria in C# di Alessandro Borgacci e Daniel Crevatin: analisi, schema ER, UML e programma.">
+  <link rel="icon" href="assets/img/icona.svg">
+  <!-- carico subito i caratteri, così il testo non cambia forma -->
+  <link rel="preload" href="assets/font/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/font/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <div class="contenitore">
+      <a class="nome" href="index.html">Alessandro Borgacci</a>
+      <nav class="menu" id="menu" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="chi-sono.html">Chi sono</a>
+        <a href="fsl.html">Scuola Lavoro</a>
+        <a href="extra.html">Attività extra</a>
+        <a href="personali.html" aria-current="page">Attività personali</a>
+      </nav>
+      <button class="comando" id="cambia-tema" type="button">Tema scuro</button>
+      <button class="comando" id="apri-menu" type="button">Menu</button>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <div class="denim titolo-pagina">
+      <div class="contenitore">
+        <p class="indietro"><a href="personali.html">Torna alle attività personali</a></p>
+        <h1>Gestionale della pizzeria</h1>
+        <p>Progetto dell'anno in quarta AM, fatto con Daniel Crevatin.</p>
+      </div>
+    </div>
+
+    <div class="contenitore pagina">
+      <section>
+        <h2>Il programma</h2>
+        <p class="introduzione">Gestisce clienti, dipendenti, pizze, ordini, tavoli e pagamenti.</p>
+        <p>È scritto in C# con Windows Forms e ha otto sezioni, ognuna con una tabella e l'inserimento dei dati. I dati restano in memoria, nelle liste di C#.</p>
+        <h3>Le fasi del lavoro</h3>
+        <ol class="elenco">
+          <li>Analisi del sistema</li>
+          <li>Schema ER</li>
+          <li>Diagramma UML delle classi</li>
+          <li>Programma in C#</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Schema ER e diagramma UML</h2>
+        <p>Clicca su un'immagine per ingrandirla.</p>
+        <div class="affianca foto-larga">
+          <figure>
+            <a href="assets/img/pizzeria-er.jpg">
+              <img src="assets/img/pizzeria-er.jpg" alt="Schema ER della pizzeria disegnato a mano" width="1600" height="1175">
+            </a>
+            <figcaption>Lo schema ER disegnato a mano.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/img/pizzeria-uml.png">
+              <img class="anteprima-uml" src="assets/img/pizzeria-uml.png" alt="Diagramma UML delle classi del gestionale" width="1100" height="2403">
+            </a>
+            <figcaption>Il diagramma UML delle classi.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <h2>Cosa ho imparato</h2>
+        <dl class="voci">
+          <div><dt>Generalizzazione</dt><dd>Persona è la base di Cliente e Dipendente.</dd></div>
+          <div><dt>Dallo schema al codice</dt><dd>ER, UML e classi descrivono lo stesso sistema in tre modi.</dd></div>
+          <div><dt>Da migliorare</dt><dd>Salvare i dati in un database SQL.</dd></div>
+        </dl>
+      </section>
+    </div>
+  </main>
+
+  <footer class="piede">
+    <div class="contenitore">
+      <p>Alessandro Borgacci, classe 5AM, ITIS Marconi Pieralisi di Jesi. Esame di Stato 2027.</p>
+      <p><a href="https://github.com/CLASSI-PALLOTTA/pcto-alessandro-borgacci">Codice del sito su GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

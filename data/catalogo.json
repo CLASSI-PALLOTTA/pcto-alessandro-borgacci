@@ -1,0 +1,29 @@
+[
+  {
+    "titolo": "BallGame",
+    "testo": "Videogioco a piattaforme con tre livelli, fatto con Daniel Crevatin.",
+    "tecnologie": ["C#", "Windows Forms"],
+    "immagine": "assets/img/gioco-scena.jpg",
+    "descrizione": "La palla rossa, il mostro, gli spuntoni e la bandiera di BallGame",
+    "pagina": "gioco.html",
+    "link": "Come funziona il gioco"
+  },
+  {
+    "titolo": "Gestionale della pizzeria",
+    "testo": "Il progetto dell'anno di quarta: dall'analisi allo schema ER, dal diagramma UML al programma.",
+    "tecnologie": ["C#", "Windows Forms", "Schema ER", "UML"],
+    "immagine": "assets/img/pizzeria-er.jpg",
+    "descrizione": "Schema ER della pizzeria disegnato a mano su un foglio a quadretti",
+    "pagina": "pizzeria.html",
+    "link": "Le fasi del progetto"
+  },
+  {
+    "titolo": "Questo sito",
+    "testo": "Un sito statico senza librerie, organizzato con il modello MVC e pubblicato con GitHub Pages.",
+    "tecnologie": ["HTML", "CSS", "JavaScript", "Git"],
+    "immagine": "assets/img/sito.jpg",
+    "descrizione": "La pagina iniziale di questo sito",
+    "pagina": "personali.html#sito",
+    "link": "Come è fatto il sito"
+  }
+]
